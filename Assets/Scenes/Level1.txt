@@ -1,0 +1,3 @@
+Escena simulada del videojuego 2D con disparo de balas.
+El jugador dispara al presionar la tecla ESPACIO.
+Las balas tienen trayectoria lineal y no se ven afectadas por la gravedad.
